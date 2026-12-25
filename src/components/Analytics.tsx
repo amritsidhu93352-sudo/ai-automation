@@ -67,7 +67,7 @@ export const Analytics: React.FC = () => {
               Connect an Instagram Professional account or Facebook Page to retrieve live Meta Insights.
             </span>
           </div>
-          <button onClick={() => setRoute('accounts')} className="btn-secondary text-xs">
+          <button onClick={() => setRoute('settings')} className="btn-secondary text-xs">
             Connect Meta Account
           </button>
         </div>

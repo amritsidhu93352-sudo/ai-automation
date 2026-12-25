@@ -61,8 +61,8 @@ export const VideoEditor: React.FC = () => {
         <Film className="h-12 w-12 text-slate-600" />
         <h2 className="mt-4 text-lg font-semibold text-white">No Video Selected</h2>
         <p className="mt-1 text-xs text-slate-400">Upload a video first to use the AI Studio & Editor.</p>
-        <button onClick={() => setRoute('upload')} className="btn-primary mt-5 text-xs">
-          Go to Bulk Upload
+        <button onClick={() => setRoute('videos')} className="btn-primary mt-5 text-xs">
+          Go to Upload & Videos
         </button>
       </div>
     );

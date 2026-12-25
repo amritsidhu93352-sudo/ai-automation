@@ -160,7 +160,7 @@ export const VideoLibrary: React.FC = () => {
               <CheckCircle2 className="h-3.5 w-3.5" /> Bulk Approve
             </button>
             <button
-              onClick={() => setRoute('scheduler')}
+              onClick={() => setRoute('schedule')}
               className="btn-secondary py-1.5 text-xs"
             >
               <CalendarPlus className="h-3.5 w-3.5" /> Schedule
@@ -183,7 +183,7 @@ export const VideoLibrary: React.FC = () => {
         <div className="glass-card flex flex-col items-center justify-center rounded-2xl py-16 text-center">
           <Film className="h-10 w-10 text-slate-600" />
           <p className="mt-3 text-sm text-slate-400">No videos match the current filter.</p>
-          <button onClick={() => setRoute('upload')} className="btn-primary mt-4 text-xs">
+          <button onClick={() => setRoute('videos')} className="btn-primary mt-4 text-xs">
             Upload Videos
           </button>
         </div>

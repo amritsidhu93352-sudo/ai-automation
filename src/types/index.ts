@@ -263,11 +263,7 @@ export interface SystemHealth {
 
 export type AppRoute =
   | 'dashboard'
-  | 'upload'
-  | 'library'
+  | 'videos'
   | 'editor'
-  | 'scheduler'
-  | 'calendar'
-  | 'analytics'
-  | 'accounts'
+  | 'schedule'
   | 'settings';
